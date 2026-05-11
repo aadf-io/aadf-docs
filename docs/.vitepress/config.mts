@@ -3,7 +3,7 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   title: 'AADF',
   description: 'Autonomous Agent Development Framework — AI-native SDLC',
-  base: '/',
+  base: '/aadf-docs/',
   themeConfig: {
     logo: '/logo.svg',
     nav: [
